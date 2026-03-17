@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-neon-blue: #00f0ff;
+  --color-neon-purple: #b026ff;
+  --color-neon-green: #39ff14;
+  --color-dark-bg: #050505;
+  --color-dark-card: rgba(15, 15, 15, 0.7);
+
+  --font-cyber: var(--font-chakra-petch), sans-serif;
+  --font-mono: var(--font-share-tech-mono), monospace;
+  
+  --animate-pulse-fast: pulse-fast 1s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulse-fast {
+  0%, 100% { opacity: 1; }
+  50% { opacity: .5; }
+}
+
+:root {
+  --background: #050505;
+  --foreground: #e0e0e0;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-cyber);
+  overflow-x: hidden;
+  /* Hides default selection color to make it customized */
+}
+
+::selection {
+  background: var(--color-neon-blue);
+  color: #000;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #000;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-neon-purple);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-neon-blue);
+}
+
+/* Base futuristic elements */
+.glass-panel {
+  background: var(--color-dark-card);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.neon-text-blue {
+  text-shadow: 0 0 5px var(--color-neon-blue), 0 0 20px var(--color-neon-blue);
+  color: #fff;
+}
+
+.neon-text-purple {
+  text-shadow: 0 0 5px var(--color-neon-purple), 0 0 20px var(--color-neon-purple);
+  color: #fff;
+}
+
+.neon-text-green {
+  text-shadow: 0 0 5px var(--color-neon-green), 0 0 20px var(--color-neon-green);
+  color: #fff;
+}
+
+.neon-box-blue {
+  box-shadow: 0 0 10px rgba(0, 240, 255, 0.5), inset 0 0 10px rgba(0, 240, 255, 0.2);
+  border-color: var(--color-neon-blue);
+}
+
+.neon-box-purple {
+  box-shadow: 0 0 10px rgba(176, 38, 255, 0.5), inset 0 0 10px rgba(176, 38, 255, 0.2);
+  border-color: var(--color-neon-purple);
+}
